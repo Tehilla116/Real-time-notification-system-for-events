@@ -29,6 +29,9 @@ Lets one "subject" (like our EventManager) push updates to many "observers" (use
 - **Pros:** Flexible—easy to add new notification types later (e.g., SMS). Keeps code organized.
 - **Cons:** Slightly more setup initially.
 
+## Static Image
+<image src="WhatsApp Image 2025-10-07 at 07.52.14.jpeg">
+
 ## 3. Concurrency
 
 ### What is concurrency?
