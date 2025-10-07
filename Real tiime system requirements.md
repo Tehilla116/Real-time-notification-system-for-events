@@ -82,6 +82,24 @@ This is when multiple things (e.g., users registering) happen at the same time.
 ## 4. Event-Driven Design
 Instead of constant "polling" (app checking "Any changes?" every second—wasteful and slow), components "publish" events (e.g., "SpotTaken") to a central hub. Others "subscribe" and react instantly.
 - **Analogy:** A group chat—someone posts a message (event), and everyone subscribed gets it pushed live, no manual refresh needed.
+## Summary & Trade-offs
+
+### Trade-offs
+
+- **Simple vs. Scalable:** Easy designs are quick to build but may struggle with many users; complex designs scale better but require more resources.
+- **Speed vs. Accuracy:** Instant updates improve user experience but can introduce minor errors; stricter checks ensure accuracy but may slow down the system.
+- **Basic AI vs. Advanced AI:** Tag-based suggestions are lightweight and fast; advanced AI offers smarter recommendations but increases complexity and raises privacy concerns.
+
+### Ethical Considerations
+
+- **Privacy:** Collect only necessary data, store it securely, and avoid sharing with third parties.
+- **Fairness:** Ensure first-come-first-served access and implement measures to prevent bots.
+- **Inclusion:** Design for accessibility, supporting users with limited devices or internet connectivity.
+- **Transparency:** Clearly explain how user data is used and how AI-driven suggestions are generated.
+
+### How AI/Research Helped
+
+AI tools recommended the Observer pattern for real-time notifications, enabling instant updates (e.g., "Event Full", "Spot Confirmed") to multiple users. Research supported combining Observer with Factory (for flexible notification creation) and Singleton (for a unified event manager), helping to address issues like race conditions, double bookings, and inconsistent system states..
 
 
 
