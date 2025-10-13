@@ -94,3 +94,7 @@ This approach avoids polling and keeps latency minimal for connected users.
 | Factory    | Create varied notification types | NotificationFactory generates in-app, push, or email alerts                |
 | Event-driven | Scalability and modularity     | Event Publisher emits changes; subscribers react asynchronously             |
 
+## 8. Static Diaggram
+<img width="1536" height="1024" alt="Image" src="https://github.com/user-attachments/assets/19a34f46-3189-4348-a2ce-78811a8a3991" />
+## 9. Dinamic Diagram
+
