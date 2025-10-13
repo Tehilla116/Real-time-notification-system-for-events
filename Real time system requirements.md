@@ -97,4 +97,5 @@ This approach avoids polling and keeps latency minimal for connected users.
 ## 8. Static Diaggram
 <img width="1536" height="1024" alt="Image" src="https://github.com/user-attachments/assets/19a34f46-3189-4348-a2ce-78811a8a3991" />
 ## 9. Dinamic Diagram
+<img width="1536" height="1024" alt="Image" src="https://github.com/user-attachments/assets/bcf2c51e-9638-44a0-ae6a-e5f6b60d4fc9" />
 
