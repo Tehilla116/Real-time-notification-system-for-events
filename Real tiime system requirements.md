@@ -8,11 +8,9 @@
 
 ### Additional Components
 - **Log Manager:** For admins to review sign-ups.
-- **Concurrency Checker:** To prevent double bookings.
+
 
 ## 2. Design Patterns for Notification
-
-The assignment calls out notifications, user actions, and shared resources like event spots. My searches confirm three patterns that nail this without overcomplicating our simple model.
 
 ### Observer Pattern
 Lets one "subject" (like our EventManager) push updates to many "observers" (users or services) instantly when states change.
