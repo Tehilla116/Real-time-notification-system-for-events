@@ -46,7 +46,7 @@ Concurrency is handled using optimistic locking and message queues for high inte
 
 ### 3.2 Message Queue (Optional Enhancement)
 
-- A FIFO queue (for example, Redis or RabbitMQ) can serialize registration requests.
+- A FIFO queue.
 - Each registration request is processed sequentially to prevent race conditions.
 
 ## 4. Real-Time Architecture
