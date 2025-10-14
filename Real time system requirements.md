@@ -9,7 +9,6 @@ This project models a real-time notification system for a community event app th
 - Provide instant updates to all users when events change (for example, a spot is taken or an event becomes full).
 - Include an AI suggester that recommends similar events based on user interests.
 - Log user and system activities for admin review.
-- Maintain simplicity and scalability within classroom-level complexity.
 
 ## 2. System Components
 
