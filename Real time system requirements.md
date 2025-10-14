@@ -78,7 +78,7 @@ This approach avoids polling and keeps latency minimal for connected users.
 | Function              | Recommended Tools                                   |
 | --------------------- | ---------------------------------------------------- |
 | Frontend              | React, HTML, JavaScript                              |
-| Backend               | Node.js (Express) or PHP                             |
+| Backend               | Django                             |
 | Real-time communication | Socket.IO or Firebase Realtime Database             |
 | Database              | MySQL or PostgreSQL with version fields              |
 | Queue (optional)      | Redis or RabbitMQ                                    |
